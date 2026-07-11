@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-core
+langchain-openai
+langchain-mistralai
+langchain-community
+langgraph
+python-dotenv
+requests
+tavily-python
